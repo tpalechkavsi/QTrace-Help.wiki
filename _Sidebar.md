@@ -2,4 +2,4 @@
 
 ## [[Getting Started!|Getting Started]]
 
-[HALP](## Watertest)
+[HALP](#watertest-1)
