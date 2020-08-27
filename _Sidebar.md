@@ -2,4 +2,4 @@
 
 ## [[Getting Started!|Getting Started]]
 
-[HALP](Page.md#watertest-1)
+[HALP](https://github.com/tpalechkavsi/QTrace-Help/wiki/Getting-Started#watertest-1)
