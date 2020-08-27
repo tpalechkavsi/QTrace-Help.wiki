@@ -2,5 +2,5 @@
 
 ## [[Getting Started!|Getting Started]]
 
-[Help](#watertest)
+[Help](#watertest-1)
 
