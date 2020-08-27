@@ -1,4 +1,4 @@
-# QTrace wiki
+# Welcome!
 
 ## [[Getting Started!|Getting Started]]
 
