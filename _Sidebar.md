@@ -2,5 +2,5 @@
 
 ## [[Getting Started!|Getting Started]]
 
-[[Test3!|Test3]]
+[[Home.md|#Watertest]]
 
