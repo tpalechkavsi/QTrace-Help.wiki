@@ -2,6 +2,6 @@
 
 **[[WELCOME!|Home]]**
 
-[Prerequisites](https://github.com/tpalechkavsi/QTrace-Help/wiki/Home#Prerequisites)
+[   Prerequisites](https://github.com/tpalechkavsi/QTrace-Help/wiki/Home#Prerequisites)
 
-[Onboarding](https://github.com/tpalechkavsi/QTrace-Help/wiki/Home#Onboarding)
+[   Onboarding](https://github.com/tpalechkavsi/QTrace-Help/wiki/Home#Onboarding)
