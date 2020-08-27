@@ -1,6 +1,6 @@
-# QTrace wiki
-
 :toc:
+
+# QTrace wiki
 
 ## Test Header Two (h2)
 
