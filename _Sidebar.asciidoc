@@ -3,3 +3,6 @@
 # QTrace wiki
 
 
+[[https://github.com/tpalechkavsi/QTrace-Help/wiki/Getting-Started]]
+
+
