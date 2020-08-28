@@ -57,7 +57,10 @@
 * [Managing User Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles#ManagingUserRoles)
 
 **[Plan](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan)**
-* [Plan Management](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan#PlanManagement)
+* [Plan Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan#PlanAdministration)
+
+**[Billing](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing)**
+* [Billing Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing#BillingAdministration)
 
 
 
