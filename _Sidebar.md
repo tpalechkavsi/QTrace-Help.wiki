@@ -24,4 +24,7 @@
 **[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing)**
 * [Sharing Information with Another Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing#SharingInformationwithAnotherOrganization)
 
+**[LOGS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs)**
+* [View System Log Information](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs#ViewSystemLogInformation)
+
 
