@@ -42,5 +42,11 @@
 
 **QUALITY CONTROL**
 
+**[INCIDENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents)**
+* [Recording Incident Details](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents#RecordingIncidentDetails)
+
+**[INVESTIGATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations)**
+* [Launching an Investigation](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations#LaunchingAnInvestigation)
+
 **ADMIN**
 
