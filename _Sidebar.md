@@ -53,4 +53,11 @@
 **[USERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users)**
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
 
+**[Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles)**
+* [Managing User Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles#ManagingUserRoles)
+
+**[Plan](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan)**
+* [Plan Management](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan#PlanManagement)
+
+
 
