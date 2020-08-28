@@ -5,3 +5,4 @@
 * [Onboarding](https://github.com/tpalechkavsi/QTrace-Help/wiki/Home#Onboarding)
 
 **[ONBOARDING](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding)**
+* [Onboarding Steps](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding#Onboarding Steps)
