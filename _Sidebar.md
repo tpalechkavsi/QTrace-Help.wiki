@@ -18,7 +18,7 @@
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
 
-**[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains)**
+**[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply Chains)**
 * [Adding Supply Chains](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains#AddingSupplyChains)
 
 **[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing)**
