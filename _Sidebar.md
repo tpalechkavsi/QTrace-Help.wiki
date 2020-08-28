@@ -11,3 +11,17 @@
 
 **[PRODUCTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products)**
 * [Adding Products](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#AddingProducts)
+
+**[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
+* [Adding Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddingLocations)
+
+**[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
+* [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
+
+**[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains)**
+* [Adding Supply Chains](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains#AddingSupplyChains)
+
+**[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing)**
+* [Sharing Information with Another Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing#SharingInformationwithAnotherOrganization)
+
+
