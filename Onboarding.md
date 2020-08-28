@@ -4,6 +4,6 @@
 
 ## Data Types
 
-### Products 
-### Suppliers
-### Events
+1. ### Products 
+1. ### Suppliers
+1. ### Events
