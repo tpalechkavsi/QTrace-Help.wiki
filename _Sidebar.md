@@ -30,4 +30,7 @@
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
 * [Event Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventSettings)
 
+**[PRODUCT TRACING](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing)**
+* [How to Trace a Product](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing#HowToTraceAProduct)
+
 
