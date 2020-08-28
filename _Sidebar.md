@@ -18,10 +18,10 @@
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
 
-**[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains)**
+**[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains)**
 * [Adding Supply Chains](https://github.com/tpalechkavsi/QTrace-Help/wiki/SupplyChains#AddingSupplyChains)
 
-**[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing)**
+**[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/Information-Sharing)**
 * [Sharing Information with Another Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/InformationSharing#SharingInformationwithAnotherOrganization)
 
 **[LOGS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs)**
@@ -30,10 +30,10 @@
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
 * [Event Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventSettings)
 
-**[PRODUCT TRACING](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing)**
+**[PRODUCT TRACING](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Tracing)**
 * [How to Trace a Product](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing#HowToTraceAProduct)
 
-**[PRODUCT RECALLS](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductRecalls)**
+**[PRODUCT RECALLS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Recalls)**
 * [Initiating a Product Recall](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductRecalls#InitiatingAProductRecall)
 
 
