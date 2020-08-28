@@ -33,4 +33,7 @@
 **[PRODUCT TRACING](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing)**
 * [How to Trace a Product](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductTracing#HowToTraceAProduct)
 
+**[PRODUCT RECALLS](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductRecalls)**
+* [Initiating a Product Recall](https://github.com/tpalechkavsi/QTrace-Help/wiki/ProductRecalls#InitiatingAProductRecall)
+
 
