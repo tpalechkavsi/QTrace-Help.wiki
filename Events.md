@@ -10,3 +10,6 @@
 * ### Shipping
 * ### Decommissioning
 * ### Transporting
+
+## Active / Inactive Event Types
+## Using Custom Event Type Names
