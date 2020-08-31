@@ -1,2 +1,2 @@
-## Adding Locations
-## Editing Locations
+## Add Locations
+## Edit Locations
