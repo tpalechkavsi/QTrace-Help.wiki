@@ -34,8 +34,8 @@
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
 * [Event Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventSettings)
 * [Event Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventTypes)
-[Active / Inactive Event Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#Active/InactiveEventTypes)
-[Using Custom Event Type Names](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#UsingCustomEventTypeNames)
+* * * [Active / Inactive Event Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#Active/InactiveEventTypes)
+* * * [Using Custom Event Type Names](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#UsingCustomEventTypeNames)
 
 
 
