@@ -7,3 +7,5 @@ Administrators can choose to share the following information with other QTrace O
 * ### Company Contact Info
 * ### Tracing Data
 * ### Suppliers Entered
+
+## Linked Organizations
