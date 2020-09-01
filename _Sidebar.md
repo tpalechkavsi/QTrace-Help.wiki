@@ -15,7 +15,8 @@
 * [Adding Products](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#AddingProducts)
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
-* [Adding Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddingLocations)
+* [Add Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocations)
+* [Edit Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocations)
 
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
