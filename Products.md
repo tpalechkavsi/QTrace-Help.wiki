@@ -1,5 +1,7 @@
 ## Product Dashboard
 
+### Recent Products
+
 ## Product Search
 
 ## Adding Products
