@@ -18,6 +18,8 @@
 * [Add Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocations)
 * [Edit Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocations)
 
+**[SUPPLIERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers)**
+
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
 
