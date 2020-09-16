@@ -18,6 +18,10 @@
 
 ## Product Components
 
+### Adding Components
+
+### Component Suppliers
+
 ## Product Codes
 
 ## GS1 Information
