@@ -1,3 +1,7 @@
+## Events Dashboard
+
+### Recent Events 
+
 ## Event Settings
 
 ## Event Types
