@@ -4,6 +4,9 @@
 
 ## Event Settings
 
+### Activating / Deactivating Event Types
+### Customer Event Type Names
+
 ## Event Types
 
 * ### Commissioning
