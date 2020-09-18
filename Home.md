@@ -2,8 +2,6 @@
 
 ## Prerequisites
 
-## Onboarding
-
 ## Organization Settings
 
 ## Organization Chat
