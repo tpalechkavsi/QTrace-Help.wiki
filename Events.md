@@ -5,7 +5,7 @@
 ## Event Settings
 
 ### Activating / Deactivating Event Types
-### Customer Event Type Names
+### Custom Event Type Names
 
 ## Event Types
 
