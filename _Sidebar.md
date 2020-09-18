@@ -19,6 +19,14 @@
 * [Edit Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocations)
 
 **[SUPPLIERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers)**
+* [Supplier Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierDashboard)
+* [Adding Suppliers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#AddingSuppliers)
+* [Edit Suppliers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#EditSuppliers)
+* [Supplier Codes](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierCodes)
+* [Supplier Products](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierProducts)
+* [Supplier Contacts](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierContacts)
+* [Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#Locations)
+* [Custom Fields](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#Custom Fields)
 
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
