@@ -33,6 +33,11 @@ An Administrator for your Organization can add or modify Roles:
 Once Roles have been established, Administrators can assign the roles to each user in the system:
 
 1.  Click Users in the sidebar.
+
 1. Select REGISTERED USERS or INVITED USERS in the navbar.
+
 1. Click the Edit button next to a User.
-1. 
+
+1. Update Role field.
+
+1. Click Save.
