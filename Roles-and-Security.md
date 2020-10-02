@@ -16,6 +16,11 @@ An Administrator for your Organization can add or modify Roles:
 
 1. Click Roles in the sidebar.
 
+1. 1. Add Role
+   1. Click Add Role
+   1. Modify Role
+
+
 ### Assign Roles to Users
 
 Once Roles have been established, Administrators can assign the roles to each user in the system:
