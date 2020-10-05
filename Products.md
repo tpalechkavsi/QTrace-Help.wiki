@@ -16,7 +16,9 @@
 
 ### Brand
 
-### Country of Origin Product Labels
+### Country of Origin 
+
+### Product Labels
 
 ## Product Components
 
