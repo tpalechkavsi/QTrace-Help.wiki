@@ -79,5 +79,8 @@
 **[Billing](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing)**
 * [Billing Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing#BillingAdministration)
 
+**[Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/Organization)**
+* [Organization Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing#Organization Settings)
+
 
 
