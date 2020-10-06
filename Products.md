@@ -1,6 +1,6 @@
 ## Product Dashboard
 
-![](https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/products_productdashboard.png)
+https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/products_productdashboard.png
 
 ### Recent Products
 
