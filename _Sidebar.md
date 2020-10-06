@@ -62,16 +62,16 @@
 **[USERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users)**
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
 
-**[Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles)**
+**[ROLES](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles)**
 * [Managing User Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles#ManagingUserRoles)
 
-**[Plan](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan)**
+**[PLAN](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan)**
 * [Plan Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan#PlanAdministration)
 
-**[Billing](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing)**
+**[BILLING](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing)**
 * [Billing Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Billing#BillingAdministration)
 
-**[Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/Organization)**
+**[ORGANIZATION SETTINGS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Organization)**
 * [Organization Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Organization#OrganizationSettings)
 
 
