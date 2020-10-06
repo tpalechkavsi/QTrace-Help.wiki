@@ -1,4 +1,6 @@
-![Test Alt Text](https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/qtracetestimage.png)## Product Dashboard
+![Test Alt Text](https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/qtracetestimage.png)
+
+## Product Dashboard
 
 ### Recent Products
 
