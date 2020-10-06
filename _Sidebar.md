@@ -63,7 +63,7 @@
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
 
 **[ROLES](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles)**
-* [Add or Edit User Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles#AddorEditUserRoles)
+* [Add or Edit Roles](https://github.com/tpalechkavsi/QTrace-Help/wiki/Roles#AddorEditRoles)
 
 **[PLAN](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan)**
 * [Plan Administration](https://github.com/tpalechkavsi/QTrace-Help/wiki/Plan#PlanAdministration)
