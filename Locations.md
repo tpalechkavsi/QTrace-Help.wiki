@@ -35,5 +35,7 @@ Complete the following steps to assign Location access to a User:
 1. 
 
 
+
+
 ### Related Information:
 
