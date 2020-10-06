@@ -1,6 +1,6 @@
-![Test Alt Text](https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/qtracetestimage.png)
-
 ## Product Dashboard
+
+![Product Dashboard](https://qtracepublicwebsite.blob.core.windows.net/qtrace-help/products_productdashboard.png)
 
 ### Recent Products
 
