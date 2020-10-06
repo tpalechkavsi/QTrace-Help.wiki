@@ -8,8 +8,6 @@
 * [Data Requirements](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding#DataRequirements)
 * [Data Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding#DataTypes)
 
-**ORGANIZATION**
-
 **[PRODUCTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products)**
 * [Adding Products](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#AddingProducts)
 * [Product Components](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#ProductComponents)
@@ -41,8 +39,6 @@
 **[LOGS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs)**
 * [View System Log Information](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs#ViewSystemLogInformation)
 
-**TRACK AND TRACE**
-
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
 * [Event Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventSettings)
 * [Event Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events#EventTypes)
@@ -57,15 +53,11 @@
 **[PRODUCT RECALLS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Recalls)**
 * [Initiating a Product Recall](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Recalls#InitiatingAProductRecall)
 
-**QUALITY CONTROL**
-
 **[INCIDENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents)**
 * [Recording Incident Details](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents#RecordingIncidentDetails)
 
 **[INVESTIGATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations)**
 * [Launching an Investigation](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations#LaunchingAnInvestigation)
-
-**ADMIN**
 
 **[USERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users)**
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
