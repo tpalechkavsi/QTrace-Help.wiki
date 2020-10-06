@@ -1,5 +1,3 @@
-## Roles
-
 QTrace provides static Roles that grant human users authorization to execute network tasks on behalf of their Organization. Assigning roles enables Administrators to easily control the level of access provided to each individual user in their Organization.
 
 When Onboarding new human users to QTrace, an Account Administrator for your Organization must assign one or more Roles to each user. Before assigning roles, the following prerequisites must be met:
@@ -8,9 +6,9 @@ When Onboarding new human users to QTrace, an Account Administrator for your Org
 
 * 
 
-### Add or Modify Roles
+### Add or Edit Roles
 
-An Administrator for your Organization can add or modify Roles:
+An Administrator for your Organization can add or edit Roles:
 
 1. Log in to QTrace as Administrator.
 
@@ -22,7 +20,7 @@ An Administrator for your Organization can add or modify Roles:
       1. Place a checkmark next to any required View or Edit permissions
       1. Click Save.
 
-   1. **Modify Role**
+   1. **Edit Role**
       1. Click the Edit button next to a Role
       1. Update Role Name or permissions as required.
       1. Click Save.
