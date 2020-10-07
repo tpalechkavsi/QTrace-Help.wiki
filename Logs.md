@@ -1,6 +1,13 @@
-## System Log Information
+### Log Types
 
-### Viewing Logs
+* Organization Add
+* Organization Update
+* Location Add
+* Location Update
+* Product Add
+* Product Update
+
+## Viewing Logs
 
 Users belonging to a role that has access can view system logs:
 
