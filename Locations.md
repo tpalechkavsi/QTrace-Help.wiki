@@ -20,10 +20,10 @@ The following fields are available when adding a Location:
 
 Complete the following steps to add or edit a Location:
 
-1. 
-1. 
-1. 
-1. 
+1. Click Locations in the sidebar.
+   1. 
+   1. 
+
 
 ## Assign Location Access
 
