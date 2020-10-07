@@ -9,6 +9,8 @@
 * [Data Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding#DataTypes)
 
 **[PRODUCTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products)**
+* [Product Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Dashboard)
+
 
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
