@@ -9,8 +9,7 @@
 * [Data Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Onboarding#DataTypes)
 
 **[PRODUCTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products)**
-* [Adding Products](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#AddingProducts)
-* [Product Components](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products#ProductComponents)
+
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
 * [Add Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocations)
