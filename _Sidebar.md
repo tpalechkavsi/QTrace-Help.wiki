@@ -16,8 +16,8 @@
 * [Product Components](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Components)
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
-* [Add Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocations)
-* [Edit Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocations)
+* [Add Location](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocation)
+* [Edit Location](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocation)
 
 **[SUPPLIERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers)**
 * [Supplier Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierDashboard)
