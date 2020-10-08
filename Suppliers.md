@@ -1,24 +1,3 @@
-* Supplier Contact Name
-
-* Contact First Name
-
-* Contact Last Name
-
-* Contact Email
-
-* Supplier Company Website (optional)
-
-* Street Address
-
-* City
-
-* State/Province
-
-* Postal/Zip Code
-
-* Country
-
-
 ## Supplier Dashboard
 
 ### Recent Suppliers
