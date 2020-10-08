@@ -20,7 +20,8 @@
 * [Edit Location](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#EditLocation)
 
 **[SUPPLIERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers)**
-* [Supplier Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers#SupplierDashboard)
+* [Supplier Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supplier-Dashboard)
+* [Supplier Search](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supplier-Search)
 
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
