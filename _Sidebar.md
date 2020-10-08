@@ -26,7 +26,10 @@
 * [Edit Supplier](https://github.com/tpalechkavsi/QTrace-Help/wiki/Edit-Supplier)
 
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
-* [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
+* [Customer Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customer-Dashboard)
+* [Customer Search](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customer-Search)
+* [Add Customer](https://github.com/tpalechkavsi/QTrace-Help/wiki/Add-Customer)
+* [Edit Customer](https://github.com/tpalechkavsi/QTrace-Help/wiki/Edit-Customer)
 
 **[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains)**
 * [Adding Supply Chains](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains#AddingSupplyChains)
