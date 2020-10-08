@@ -1,11 +1,5 @@
 
 
-## Product Dashboard
-
-### Recent Products
-
-## Product Search
-
 ## Adding Products
 
 ## Edit Products
