@@ -4,12 +4,6 @@
 
 ## Edit Products
 
-## Product Components
+### Product Codes
 
-### Adding Components
-
-### Component Suppliers
-
-## Product Codes
-
-## GS1 Information
+### GS1 Information
