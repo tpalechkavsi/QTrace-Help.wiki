@@ -1,6 +1,3 @@
-## Supplier Dashboard
-
-### Recent Suppliers
 
 ### Supplier Search
 
