@@ -22,6 +22,8 @@
 **[SUPPLIERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Suppliers)**
 * [Supplier Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supplier-Dashboard)
 * [Supplier Search](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supplier-Search)
+* [Add Supplier](https://github.com/tpalechkavsi/QTrace-Help/wiki/Add-Supplier)
+* [Edit Supplier](https://github.com/tpalechkavsi/QTrace-Help/wiki/Edit-Supplier)
 
 **[CUSTOMERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers)**
 * [Adding Customers](https://github.com/tpalechkavsi/QTrace-Help/wiki/Customers#AddingCustomers)
