@@ -11,6 +11,7 @@
 **[PRODUCTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Products)**
 * [Product Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Dashboard)
 * [Product Search](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Search)
+* [Product Components](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Components)
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
 * [Add Locations](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations#AddLocations)
