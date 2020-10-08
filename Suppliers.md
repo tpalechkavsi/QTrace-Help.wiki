@@ -1,14 +1,5 @@
 
 
-
-## Adding Suppliers
-
-## Edit Suppliers
-
-### Supplier Name
-
-### Website
-
 ### Supplier Labels
 
 ## Supplier Codes
