@@ -42,17 +42,19 @@
 * [View System Log Information](https://github.com/tpalechkavsi/QTrace-Help/wiki/Logs#ViewSystemLogInformation)
 
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
+* [Events Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events-Dashboard)
 
 **[TRACE](https://github.com/tpalechkavsi/QTrace-Help/wiki/Trace)**
+* [Trace Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Trace-Dashboard)
 
 **[RECALLS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Recalls)**
-
+* [Recalls Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Recalls-Dashboard)
 
 **[INCIDENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents)**
-* [Recording Incident Details](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents#RecordingIncidentDetails)
+
 
 **[INVESTIGATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations)**
-* [Launching an Investigation](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations#LaunchingAnInvestigation)
+
 
 **[USERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users)**
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
