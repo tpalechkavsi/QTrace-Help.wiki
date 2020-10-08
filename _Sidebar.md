@@ -51,10 +51,10 @@
 * [Recalls Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Recalls-Dashboard)
 
 **[INCIDENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents)**
-
+* [Incidents Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Incidents-Dashboard)
 
 **[INVESTIGATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations)**
-
+* [Investigations Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Investigations-Dashboard)
 
 **[USERS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users)**
 * [Adding Users](https://github.com/tpalechkavsi/QTrace-Help/wiki/Users#AddingUsers)
