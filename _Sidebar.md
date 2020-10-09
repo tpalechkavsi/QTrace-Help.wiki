@@ -45,7 +45,9 @@
 
 **[EVENTS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events)**
 * [Events Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Events-Dashboard)
+* [Session Events](https://github.com/tpalechkavsi/QTrace-Help/wiki/Session-Events)
 * [Event Settings](https://github.com/tpalechkavsi/QTrace-Help/wiki/Event-Settings)
+
 
 **[TRACE](https://github.com/tpalechkavsi/QTrace-Help/wiki/Trace)**
 * [Trace Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Trace-Dashboard)
