@@ -13,6 +13,8 @@
 * [Product Search](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Search)
 * [Add Product](https://github.com/tpalechkavsi/QTrace-Help/wiki/Add-Product)
 * [Edit Product](https://github.com/tpalechkavsi/QTrace-Help/wiki/Edit-Product)
+* [Product Labels](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Labels)
+* [Product Types](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Types)
 * [Product Components](https://github.com/tpalechkavsi/QTrace-Help/wiki/Product-Components)
 
 **[LOCATIONS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Locations)**
