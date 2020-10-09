@@ -34,7 +34,7 @@
 * [Edit Customer](https://github.com/tpalechkavsi/QTrace-Help/wiki/Edit-Customer)
 
 **[SUPPLY CHAINS](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains)**
-* [Adding Supply Chains](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains#AddingSupplyChains)
+* [Supply Chains Dashboard](https://github.com/tpalechkavsi/QTrace-Help/wiki/Supply-Chains-Dashboard)
 
 **[INFORMATION SHARING](https://github.com/tpalechkavsi/QTrace-Help/wiki/Information-Sharing)**
 * [Sharing Information with Another Organization](https://github.com/tpalechkavsi/QTrace-Help/wiki/Information-Sharing#SharingInformationwithAnotherOrganization)
