@@ -1,13 +1,13 @@
 Dashboard description.
 
-Recent Customers
+## Recent Customers
 
-Customer Search
+## Customer Search
 
-Edit Customer Labels
+## Edit Customer Labels
 
-Import Customers
+## Import Customers
 
-Export Customers
+## Export Customers
 
-Add Customer
+## Add Customer
